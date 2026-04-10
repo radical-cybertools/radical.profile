@@ -1,0 +1,7 @@
+
+include *.py *.json *.md *.sh *.txt
+include MANIFEST.in LICENSE.md VERSION
+
+recursive-include src      *.sh *.json
+recursive-include examples *.py *.json
+

@@ -1,0 +1,45 @@
+*.py[cod]
+VERSION
+.env
+ve/
+
+# C extensions
+*.so
+
+# Packages
+*.egg
+*.egg-info
+dist
+build
+eggs
+parts
+var
+sdist
+develop-eggs
+.installed.cfg
+lib
+lib64
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage reports
+.coverage
+.tox
+nosetests.xml
+*.log
+*.prof
+
+# Translations
+*.mo
+
+# Developer
+.mr.developer.cfg
+.project
+.pydevproject
+.idea
+
+# Cache
+__pycache__/
+.pytest_cache/
+.cache/
